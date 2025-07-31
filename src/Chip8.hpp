@@ -44,7 +44,7 @@ public:
   int Y = 0; // 4-bit register identifier
 
   void initialize();
-  void load_rom();
+  void load_rom(string filename);
   void emulate_cycle();
   bool draw_flag();
 };

@@ -51,6 +51,7 @@
     "variant": "cpp",
     "vector": "cpp",
     "algorithm": "cpp",
-    "iterator": "cpp"
+    "iterator": "cpp",
+    "fstream": "cpp"
   }
 }
