@@ -23,6 +23,7 @@ public:
 
   int delay_timer;
   int sound_timer;
+  bool draw_flag;
 
   int stack[16];
   int memory[4096];
@@ -34,8 +35,10 @@ public:
   int I  = 0; // 12-bit register for memory address (similar to void pointer)
 
   unsigned short opcode;
-  int chip8_fontset[640];
   
+  uint8_t key[16];  // holds the state of all the input keys
+  uint32_t display[64 * 32];
+
   // opcode components
   int NNN = 0; // address
   int NN = 0; // 8-bit constant
@@ -46,7 +49,6 @@ public:
   void initialize();
   void load_rom(string filename);
   void emulate_cycle();
-  bool draw_flag();
 };
 
 #endif
